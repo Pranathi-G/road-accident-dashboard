@@ -7,10 +7,12 @@ Original file is located at
     https://colab.research.google.com/drive/1qmrGNQGWsC4DW8rZUwJYZTxidXHSoTw2
 """
 
-!pip install streamlit plotly pandas pyngrok
 
-from google.colab import files
-uploaded = files.upload()
+
+import streamlit as st
+import pandas as pd
+import plotly.express as px
+
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
